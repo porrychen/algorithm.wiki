@@ -1,7 +1,7 @@
 Welcome to the algorithm wiki!
 
 ## Algorithm
-
+go to [algorithm](https://github.com/porrychen/algorithm/wiki/Algorithm)
 
 ## Vim
 
