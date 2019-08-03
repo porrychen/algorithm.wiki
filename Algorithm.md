@@ -10,6 +10,13 @@ Active thinking, make yourself smarter
 1. Binary search
 
 ## Divide Conquer & Traverse
+
 ### Divide Conquer
 1. Down to up
 2. Merge Sort is a typical example
+3. Usually, the function returns a value
+
+### Traverse
+1. Up to Down
+2. Quick Sort is a typical example
+3. Normally, the function does not return any value
