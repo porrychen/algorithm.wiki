@@ -8,3 +8,8 @@ Active thinking, make yourself smarter
 
 ## Search
 1. Binary search
+
+## Divide Conquer & Traverse
+### Divide Conquer
+1. Down to up
+2. Merge Sort is a typical example
