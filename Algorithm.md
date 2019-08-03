@@ -7,7 +7,8 @@ Active thinking, make yourself smarter
 2. Merge Sort
 
 ## Search
-1. Binary search
+1. Breadth-First Search
+2. Binary search
 
 ## Partition
 
