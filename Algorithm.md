@@ -9,6 +9,12 @@ Active thinking, make yourself smarter
 ## Search
 1. Binary search
 
+## Partition
+
+### Two pointers in the same direction
+
+### Two pointers in the opposite direction
+
 ## Divide Conquer & Traverse
 
 ### Divide Conquer
